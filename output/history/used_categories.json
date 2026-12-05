@@ -803,7 +803,39 @@
     {
       "category": "Growth",
       "date": "2026-12-04"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-05"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-05"
+    },
+    {
+      "category": "Creativity",
+      "date": "2026-12-05"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-05"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2026-12-05"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-05"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-05"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-05"
     }
   ],
-  "last_updated": "2026-12-04T21:23:37.476908"
+  "last_updated": "2026-12-05T21:09:30.704104"
 }
