@@ -27407,7 +27407,399 @@
       "transliteration": "Mitoonam be yek soday vaazeh GOOSH bedam.",
       "category": "Mindfulness",
       "generated_at": "2026-12-06T21:07:05.390498"
+    },
+    {
+      "english": "Hey, how’s it going with you?",
+      "persian": "سلام، حالت چطور است، با تو چه خبر است؟",
+      "transliteration": "Salam, hⱥl-at chetor ast, ba to che khabar ast?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "It’s great to finally put faces to names.",
+      "persian": "خیلی خوب است بالاخره چهره‌ها را با اسم‌ها یکی کنم.",
+      "transliteration": "Kheili khoob ast bale khare chehre-ha ra ba esm-ha yek konam.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "So, what brings you to this event?",
+      "persian": "خب، چی شما را به این برنامه آورد؟",
+      "transliteration": "Khey, chi shoma ra be in barname avard?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Thanks for saying hello, I appreciate it.",
+      "persian": "ممنون که سلام کردی، واقعاً لطف کردی.",
+      "transliteration": "Mamanun ke salam kardi, vaghean lotf kardi.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I’m new here, where do I start?",
+      "persian": "من تازه اینجا هستم، از کجا شروع کنم؟",
+      "transliteration": "Man taze inja hastam, az koja shoroo konam?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Do you come to gatherings like this often?",
+      "persian": "شما معمولاً به چنین جمع‌هایی می‌آیید؟",
+      "transliteration": "Shoma moamolan be chenin jam’-hai mi-āyid?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "That smile makes it easy to talk.",
+      "persian": "اون لبخندت حرف زدن رو راحت می‌کنه.",
+      "transliteration": "On labkhandet harf zadan ro rahat mikone.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Joy is spilling out of me",
+      "persian": "شادی از دلم می ریزد",
+      "transliteration": "shaadi az delam mi reezad",
+      "category": "Joy",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I’m quietly happy, it’s real",
+      "persian": "خیلی آروم شادم، واقعی است",
+      "transliteration": "kheyli aarom shaadam, vaaqeiy ast",
+      "category": "Joy",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "This walk feels like a hug",
+      "persian": "این قدم زدن مثل آغوش است",
+      "transliteration": "in qadam zadan mesle aghoosh ast",
+      "category": "Joy",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I found my smile mid-day",
+      "persian": "وسط روز لبخندم را پیدا کردم",
+      "transliteration": "vasat-e roz labkhandam ra peyda kardam",
+      "category": "Joy",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "My chest feels warm with joy",
+      "persian": "سینه ام از شادی گرم شده",
+      "transliteration": "sine-ame az shaadi garm shode",
+      "category": "Joy",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "A text made me feel lighter",
+      "persian": "یک پیام حالم را سبک کرد",
+      "transliteration": "yek paayam hal-am ra sebbk kard",
+      "category": "Joy",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I can feel good things returning",
+      "persian": "انگار چیزای خوب دارن برمی گردن",
+      "transliteration": "angaari chizaay khoob daaran ber migardan",
+      "category": "Joy",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Pause, then choose the long game.",
+      "persian": "مکث کن، بعد بازیِ بلندمدت را انتخاب کن.",
+      "transliteration": "makS kon, ba'de baZI-e bolandmodat ra enteKhab kon.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Trade ego for clarity.",
+      "persian": "اگهیِ نفس را بده، شفافیت بگیر.",
+      "transliteration": "aghi-e nafs ra bede, sheffafiyat begir.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Let results teach you quietly.",
+      "persian": "بگذار نتیجه‌ها آروم بهت درس بدهند.",
+      "transliteration": "begzar natije-ha arom ba'yon esh dadan.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Be gentle with yourself, still improve.",
+      "persian": "با خودت مهربان باش، اما بهتر شو.",
+      "transliteration": "ba khod-et mehrubân bâsh, ammâ behtar sho.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Don't fear being wrong, learn.",
+      "persian": "از اشتباه نترس، یاد بگیر.",
+      "transliteration": "az eshtebâh natarS, yâd begir.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Choose the easier path, sometimes.",
+      "persian": "گاهی مسیرِ ساده‌تر را انتخاب کن.",
+      "transliteration": "gâhi masir-e sâde-tar ra enteKhab kon.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Keep promises, especially small ones.",
+      "persian": "قول‌ها را نگه دار، حتی قول‌های کوچک.",
+      "transliteration": "ghol-hâ ra negah dâr, hattâ ghol-hâ-ye koochek.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I move my body, not my mood.",
+      "persian": "من بدنم را حرکت می‌دهم، نه خلقم را.",
+      "transliteration": "man badanam ra harakat midaham, na khalqam ra.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I go for ten minutes, then decide.",
+      "persian": "ده دقیقه می‌روم، بعد تصمیم می‌گیرم.",
+      "transliteration": "deh daghighe miravam, bad tasim migiram.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "My joints thank me for slow starts.",
+      "persian": "مفصل‌هایم بابت شروع آهسته از من تشکر می‌کنند.",
+      "transliteration": "mefselham bavat eshte ghashte ezaman tashakkor mikonan.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I watch my posture in mirrors.",
+      "persian": "حواسم به فرم ایستادنم جلوی آینه است.",
+      "transliteration": "havasam be فرم ايستادنam jelooye aayene ast.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Breath by breath, my mind settles.",
+      "persian": "نفس‌به‌نفس، ذهنم آرام می‌شود.",
+      "transliteration": "nafas-be-nafas, zahn-e man aram mishavad.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I sweat, then I celebrate progress.",
+      "persian": "عرق می‌ریزم، بعد پیشرفت را جشن می‌گیرم.",
+      "transliteration": "araq mirezam, bad pishraft ra jashn migiram.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I cool down until my heart slows.",
+      "persian": "کول‌داون می‌کنم تا ضربانم آرام شود.",
+      "transliteration": "cool down mikesham ta zarbanam aram shavad.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Do you have water without ice?",
+      "persian": "آب بدون یخ دارید؟",
+      "transliteration": "âb ودun yakh dârid?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I’ll try the chef’s rice dish.",
+      "persian": "می‌خوام غذای برنجِ مخصوصِ آشپز را امتحان کنم.",
+      "transliteration": "mikhâham ghazâye berenj-e momtâz-e âshpaz-râ emtehân konam.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Is there an option without dairy?",
+      "persian": "گزینه‌ای بدون لبنیات دارید؟",
+      "transliteration": "gzinâye bedun labniyât dârid?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Can I have it less oily?",
+      "persian": "می‌شود کم‌روغن‌ترش کنید؟",
+      "transliteration": "mishavad kam-roghannarsh konid?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Can we get one check, please?",
+      "persian": "می‌شود یک حساب جدا بدهید؟",
+      "transliteration": "mishavad yek hesâb jodâ bedeid?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I need it allergy-safe, please.",
+      "persian": "لطفاً برای حساسیت، مطمئنش کنید.",
+      "transliteration": "lotfan barâye hassâsiyat, motma'ensh konid.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "What drinks go well with this?",
+      "persian": "چه نوشیدنی‌ای با این غذا خوب می‌شود؟",
+      "transliteration": "che nushidani-i bâ in ghazâ khub mishavad?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I turn today into one brave act.",
+      "persian": "امروز را فقط به یک کار شجاعانه تبدیل می‌کنم.",
+      "transliteration": "emruz ra tanha be yek kar shejāyān e tabdil mikonam.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I pause, and choose my next step.",
+      "persian": "مکث می‌کنم، و قدم بعدی را انتخاب می‌کنم.",
+      "transliteration": "makhs mikonam, va qadam bad' i ra entekhab mikonam.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I practice gratitude without pretending.",
+      "persian": "قدردانی می‌کنم، بدون اینکه وانمود کنم.",
+      "transliteration": "qadrdāni mikonam, bedun e inke vānmi konam.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I keep my word to myself.",
+      "persian": "قولم را به خودم نگه می‌دارم.",
+      "transliteration": "gholam rā be khodam negah midaram.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I don’t chase people, I invest in me.",
+      "persian": "دنبال آدم‌ها نمی‌دوم، روی خودم سرمایه‌گذاری می‌کنم.",
+      "transliteration": "dunbāl ādam hā nemidum, ruye khodam sar m āye gozar i mikonam.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I say no to my loudest urge.",
+      "persian": "به قوی‌ترین هوسم نه می‌گویم.",
+      "transliteration": "be qav i t arin hawsam na miguyam.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I learn from mistakes, not my shame.",
+      "persian": "از اشتباهم یاد می‌گیرم، نه از خجالت.",
+      "transliteration": "az eshtebāh am yād migirim, na az kh ejālat.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "I think I'm on the wrong road",
+      "persian": "فکر کنم توی مسیر اشتباهم، کمک می‌کنید؟",
+      "transliteration": "Fekr konam توی masir eshtebahmam, komak mikoenid?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Can you tell me the nearest gate?",
+      "persian": "نزدیک‌ترین دروازه کجاست؟",
+      "transliteration": "Nazdiktarin darvaze kojast?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Which bus should I catch for there?",
+      "persian": "برای اونجا کدوم اتوبوس رو بگیرم؟",
+      "transliteration": "Baraye onja kodom otobus ro begirim?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Do I go straight or turn now?",
+      "persian": "الان مستقیم می‌رم یا پیچ؟",
+      "transliteration": "AlAn mostaqim mireh ya peich?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Where can I find a taxi stand?",
+      "persian": "ایستگاه تاکسی کجاست؟",
+      "transliteration": "Istgah Taksi kojast?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Can I walk there safely at night?",
+      "persian": "شب‌ها پیاده رفتنش امنه؟",
+      "transliteration": "Shabha peyade raftanesh emneh?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "What time does the tram run here?",
+      "persian": "ساعت‌های رفت و آمد تراموا اینجاست؟",
+      "transliteration": "Saat haye raft va amade tramva injaast?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Does this route go to the airport?",
+      "persian": "این مسیر به فرودگاه می‌ره؟",
+      "transliteration": "in masir be farودgâh mi-ре?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "How long until the next bus?",
+      "persian": "تا اتوبوس بعدی چند دقیقه مونده؟",
+      "transliteration": "ta اتوبوس bâ'di chand dəقیقه mânde?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Which line number is this?",
+      "persian": "این کدوم خطه، شماره‌اش چنده؟",
+      "transliteration": "in kodum xəṭe, shomâre-ash chandə?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Is there a schedule I can check?",
+      "persian": "برنامه حرکتش رو کجا می‌تونم ببینم؟",
+      "transliteration": "barname-ye xarte-kârro kja mitunam bebínam?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Is there a seat available near me?",
+      "persian": "نزدیکم جایی برای نشستن هست؟",
+      "transliteration": "nazdikam jayi barâye neshastan hast?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Can I bring my bag on board?",
+      "persian": "میشه چمدون رو با خودم بیارم داخل؟",
+      "transliteration": "mishe chamdon ro ba xodam biyâram dâxel?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-08T02:48:48.738994"
+    },
+    {
+      "english": "Do you accept contactless cards here?",
+      "persian": "اینجا کارت بدون تماس قبول می‌کنن؟",
+      "transliteration": "inja kârt bedun-e tamâs qobul mikonan?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-08T02:48:48.738994"
     }
   ],
-  "last_updated": "2026-12-06T21:07:05.390498"
+  "last_updated": "2026-12-08T02:48:48.738994"
 }
