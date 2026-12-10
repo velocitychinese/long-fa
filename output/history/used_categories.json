@@ -899,7 +899,39 @@
     {
       "category": "Public Transportation",
       "date": "2026-12-08"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Strength",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-12-10"
     }
   ],
-  "last_updated": "2026-12-08T02:48:48.763650"
+  "last_updated": "2026-12-10T03:57:26.286933"
 }
