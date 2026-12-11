@@ -28191,7 +28191,399 @@
       "transliteration": "HAMEH LOT-FAN yek DESER BAR-dar-id.",
       "category": "Celebrations & Parties",
       "generated_at": "2026-12-10T03:57:26.267095"
+    },
+    {
+      "english": "You make time feel easy.",
+      "persian": "تو کاری می‌کنی زمان راحت بگذره.",
+      "transliteration": "to kari mikoni zamān rāhat begzare.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I love our long talks.",
+      "persian": "دوست دارم این همه طولانی حرف می‌زنیم.",
+      "transliteration": "doost dārām in hame tolanī harf mizanim.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Thanks for cheering me on.",
+      "persian": "مرسی که بهم انرژی می‌دی و تشویقم می‌کنی.",
+      "transliteration": "merci ke beham enerji midi va tashvīqam mikoni.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "When I'm stressed, you calm me.",
+      "persian": "وقتی استرسم زیاده، تو آرومم می‌کنی.",
+      "transliteration": "vaghti estresam ziāde, to ārūmam mikoni.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "You get my vibe instantly.",
+      "persian": "تو همون لحظه حال و هوام رو می‌فهمی.",
+      "transliteration": "to hamun lahze hāl o havām ro mifahmi.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "You remind me I'm not alone.",
+      "persian": "یادآوری می‌کنی که تنها نیستم.",
+      "transliteration": "yādāvarī mikoni ke tanhā nistam.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Let’s be each other’s people.",
+      "persian": "بیا کنار هم باشیم، آدم‌های هم دیگه.",
+      "transliteration": "biyā kenār ham bashim, ādamhāye ham dige.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I have severe bleeding, please help",
+      "persian": "خونریزی شدیدی دارم، لطفا کمکم کنید",
+      "transliteration": "Khoonrizi-ye shadidi دارم، lotfan komakam konid",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "My breathing sounds wheezy, help now",
+      "persian": "نفس کشیدنم خس خس دارد، الان کمک کنید",
+      "transliteration": "Nafse keshidnam khasa khasa darad, alan komak konid",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I feel hot and I might faint",
+      "persian": "خیلی داغم شده، ممکن است بیفتم",
+      "transliteration": "Kheyli daagam shode, mumkin ast beftam",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "My skin is turning pale, quickly",
+      "persian": "پوستم خیلی رنگ پریده، سریع",
+      "transliteration": "Pustam kheyli rang paride, seir-e",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Help, I’m having trouble speaking",
+      "persian": "کمک کنید، در حرف زدن مشکل دارم",
+      "transliteration": "Komek konid, dar harf zadan mokhsel daaram",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "My face is drooping on one side",
+      "persian": "صورتم یک طرفش افتاده",
+      "transliteration": "Sooretam yek tarafash eftade",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I think I swallowed a battery",
+      "persian": "فکر کنم یک باتری بلعیدم",
+      "transliteration": "Fekr konam yek battery bal eidam",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Do you have student pricing?",
+      "persian": "آیا برای دانشجوها تخفیف دارید؟",
+      "transliteration": "AYA baraye DANESHJOHA takhfif dARID?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Are there any package deals?",
+      "persian": "برای خرید چندتا، پکیج داریید؟",
+      "transliteration": "BARAYE kHErid CHENTA, PAKEJ dARID?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Can I see today’s offers?",
+      "persian": "می‌تونم پیشنهادهای امروز رو ببینم؟",
+      "transliteration": "MITUNAM peSHNihadHAY EMROO ro beBINAM?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "What’s the price per unit?",
+      "persian": "قیمت هر واحد چنده؟",
+      "transliteration": "GHEIMAT har VAHED chande?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "How much is shipping here?",
+      "persian": "هزینه ارسال اینجا چقدره؟",
+      "transliteration": "Hazine ersal INJA chandeRE?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Do you accept foreign currency?",
+      "persian": "ارز خارجی هم قبول می‌کنید؟",
+      "transliteration": "ARZ KHAREJI ham qabool mi KONID?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Is the price fixed or negotiable?",
+      "persian": "قیمت ثابته یا قابل مذاکره است؟",
+      "transliteration": "GHIMEt SAbeTE ya QABLE MAZAKERE ast?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "What’s the soup of the day?",
+      "persian": "سوپِ امروز چیه، لطفا؟",
+      "transliteration": "SOUP-e EMROOZ chie, lotfan?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Can I see the bread list?",
+      "persian": "می‌تونم لیستِ نان‌ها رو ببینم؟",
+      "transliteration": "Mitoonam LIST-e NAN-ha ro ببینم?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Do you have raisin rolls today?",
+      "persian": "امروز رولِ کشمشی دارید؟",
+      "transliteration": "EMROOZ ROL-e kashmishi darid?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I want a turkey sandwich, please.",
+      "persian": "یه ساندویچ با مرغ بوقلمون می‌خوام، لطفا.",
+      "transliteration": "YEK SANdVICH ba MORGH boqloon mi-khaam, lotfan.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Is there a vegetarian breakfast plate?",
+      "persian": "برای صبحانه، غذای گیاهی هم دارید؟",
+      "transliteration": "Baraye SOBHANE, ghaza-ye GIAHI ham darid?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Do you bake gluten free bread?",
+      "persian": "نانِ بدون گلوتن هم می‌پزید؟",
+      "transliteration": "نان-e BEDOON golOTAN ham mipazid?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "What tea flavors do you have?",
+      "persian": "چه طعم چایی دارید؟",
+      "transliteration": "Che TAMA-ye chai darid?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Balance my day with silence",
+      "persian": "تعادلِ روزم را با سکوت می‌سازم",
+      "transliteration": "ta'ادل-e roozaam ro ba sekuut mi-saazàm",
+      "category": "Balance",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I stop before I snap",
+      "persian": "قبل از اینکه بَرم، جلویش را می‌گیرم",
+      "transliteration": "qabl az inke baram, jelowesh ro migiram",
+      "category": "Balance",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Give my body a kind rhythm",
+      "persian": "به بدنم یک ریتمِ مهربان بده",
+      "transliteration": "be badan-am yek retm-e mehrabaan bedeh",
+      "category": "Balance",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Even effort needs warm rest",
+      "persian": "حتی تلاش هم استراحتِ نرم می‌خواهد",
+      "transliteration": "hatt i talaash ham esteraahat-e narm mixaad",
+      "category": "Balance",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I choose focus, then release",
+      "persian": "تمرکزم را انتخاب می‌کنم، بعد رها می‌کنم",
+      "transliteration": "tamarokzam ro entekhaab mi-konam, bad rha mikonam",
+      "category": "Balance",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "My pace stays human",
+      "persian": "سرعتم انسانی می‌ماند",
+      "transliteration": "sar'atam ensaani mi-mand",
+      "category": "Balance",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I soften tension, not my goals",
+      "persian": "تنش را نرم می‌کنم، نه هدف‌هایم را",
+      "transliteration": "tansh ro narm mikonam, na hatf-haam ra",
+      "category": "Balance",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Where can I get airport Wi Fi?",
+      "persian": "کجا می‌تونم وای فای فرودگاه بگیرم؟",
+      "transliteration": "Koja mi-tunam VAY FAY FORUDGAH begiram?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I need a wheelchair, please.",
+      "persian": "من ویلچر لازم دارم، لطفاً.",
+      "transliteration": "Man ویلچر lazem daram, lotfan.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "How do I find my airline desk?",
+      "persian": "چطور می‌تونم میز شرکت هواپیمایی‌ام رو پیدا کنم؟",
+      "transliteration": "Chetor mi-tunam miz SHERKAT havaPEIMAIE-am ro peida konam?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Is there a prayer room here?",
+      "persian": "اینجا اتاق نماز داره؟",
+      "transliteration": "Inja ATAGH namaz dare?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Can I buy lounge access here?",
+      "persian": "می‌تونم همینجا به سالن فرودگاه دسترسی بخرم؟",
+      "transliteration": "Mi-tunam haminja be SALAN FORUDGAH dastesI kharid?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Where is the lost and found desk?",
+      "persian": "میز اشیای گمشده کجاست؟",
+      "transliteration": "Miz ESHIAY gomshode kojast?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "Do you have a baggage scale?",
+      "persian": "ترازوی وزن چمدان دارید؟",
+      "transliteration": "TARAZOYE vazn chamdan darid?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I can do it, one breath at a time.",
+      "persian": "می‌توانم، قدم به قدم و با یک نفس.",
+      "transliteration": "mivanam, qadam be qadam va ba yek nafas.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I trust myself to ask directly.",
+      "persian": "به خودم اعتماد دارم که مستقیم بپرسم.",
+      "transliteration": "be khodam etemad دارم ke mostaqim beparsam.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I look people in the eyes.",
+      "persian": "به چشم‌هایشان نگاه می‌کنم.",
+      "transliteration": "be cheshm hayashon negah mikonam.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I accept compliments without shrinking.",
+      "persian": "تعریف را می‌پذیرم، کوچک نمی‌شوم.",
+      "transliteration": "taarif ro mii rabiram, koochak nemisham.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I can pause and still sound sure.",
+      "persian": "می‌توانم مکث کنم، باز هم مطمئن باشم.",
+      "transliteration": "mitavanim mokh sa konam, baz ham motmaen basham.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I say what I mean, clearly.",
+      "persian": "حرفم را می‌زنم، روشن و واضح.",
+      "transliteration": "harfamo mizanam, roshan va vazeh.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "My confidence grows with every attempt.",
+      "persian": "اعتمادم به خودم با هر تلاش بیشتر می‌شود.",
+      "transliteration": "etemadam be khodam ba har talash bishtar mishe.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I can be seen, even afraid",
+      "persian": "می‌شود دیده شوم، حتی اگر بترسم",
+      "transliteration": "mishavad dide shavam, hataa agar be-tarsam",
+      "category": "Courage",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I will speak, no matter what",
+      "persian": "حرفم را می‌زنم، هر طور باشد",
+      "transliteration": "harfam ra mizannam, har tor bashad",
+      "category": "Courage",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I’ll admit I don’t know, confidently",
+      "persian": "با اعتمادبه‌نفس می‌گویم نمی‌دانم",
+      "transliteration": "ba e'temad-be-nafs miguyam nemidunam",
+      "category": "Courage",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I’ll apologize for real, not to escape",
+      "persian": "واقعی عذرخواهی می‌کنم، برای فرار نیست",
+      "transliteration": "vaghean azr-khahi mikonam, baraye ferar nist",
+      "category": "Courage",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I ask, then wait my turn",
+      "persian": "می‌پرسم، بعد نوبتم را صبر می‌کنم",
+      "transliteration": "mipرسam, bad nubatam ra sabr mikonam",
+      "category": "Courage",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I’ll stand up for myself today",
+      "persian": "امروز از خودم دفاع می‌کنم",
+      "transliteration": "emruz az khodam defa' mikonam",
+      "category": "Courage",
+      "generated_at": "2026-12-11T06:25:23.603084"
+    },
+    {
+      "english": "I can walk away from the blame",
+      "persian": "از دعوای مقصرها رد می‌شوم",
+      "transliteration": "az davaye moghaserha rad mishavam",
+      "category": "Courage",
+      "generated_at": "2026-12-11T06:25:23.603084"
     }
   ],
-  "last_updated": "2026-12-10T03:57:26.267095"
+  "last_updated": "2026-12-11T06:25:23.603084"
 }
