@@ -30151,7 +30151,399 @@
       "transliteration": "emrooz TAKaan nemikhoram, faqat kontrol.",
       "category": "Sports & Fitness",
       "generated_at": "2026-12-15T10:35:21.811606"
+    },
+    {
+      "english": "Hi, how should I address you?",
+      "persian": "سلام، اسم‌تان را چگونه صدا بزنم؟",
+      "transliteration": "SAlAm, esm-ETAnrA CHegunE sEdA bezanam?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "It’s great to see you again.",
+      "persian": "خیلی خوبه دوباره می‌بینمتان.",
+      "transliteration": "KHeyli KHObe doBArE mi-BINamETAn",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Do you have any local tips?",
+      "persian": "برای اینجا یک راهنمایی داری؟",
+      "transliteration": "barAye inJA yEK rAhNAMAi dAri?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Have we met at another event?",
+      "persian": "فکر کنم قبلا اینجا دیده‌متان.",
+      "transliteration": "FEkr konam qobLA inJA dIDE-mETAn",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I’m glad we finally crossed paths.",
+      "persian": "خوشحالم که بالاخره همدیگه را دیدیم.",
+      "transliteration": "khOshhAlam ke bAlaKHare hamdiGErA dIDim",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "What do you do when you’re off?",
+      "persian": "اوقات فراغت را چطور می‌گذرانید؟",
+      "transliteration": "eQvAt farAghat rA CHetor mi-goZArAnid?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Do you prefer tea or water?",
+      "persian": "چای می‌خورید یا آب؟",
+      "transliteration": "chAy mi-Khorid yA AB?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Can I see your daily specials?",
+      "persian": "می‌تونم پیشنهادهای ویژه امروز رو ببینم؟",
+      "transliteration": "Mitoonam pishnahad hay vizheye emro ببینم?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "What’s the wait time for delivery?",
+      "persian": "زمان رسیدن سفارش چقدره؟",
+      "transliteration": "Zaman residan-e sefaresh chandehre?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Do you offer takeout right now?",
+      "persian": "الان می‌تونم غذا برای بیرون بگیرم؟",
+      "transliteration": "Alan mitoonam ghaza baraye biroon begiram?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Could we get it packed to go?",
+      "persian": "میشه لطف کنید برای بیرون بسته‌بندی کنید؟",
+      "transliteration": "Mise lotf konid baraye biroon bastebandi konid?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I’d like to pay by card.",
+      "persian": "می‌خوام با کارت پرداخت کنم.",
+      "transliteration": "Mikhaham ba kaart pardakht konam.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Do you accept Apple Pay here?",
+      "persian": "اینجا امکان پرداخت با اپل‌پی هم دارید؟",
+      "transliteration": "Inja imkan pardakht ba eپل پی ham dariid?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Is service charge included?",
+      "persian": "هزینه خدمات داخل حساب حساب شده؟",
+      "transliteration": "Hazine khadamat dakhil-e hesab hesab shode?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Yes, that decision makes sense.",
+      "persian": "بله، این تصمیم منطقیه.",
+      "transliteration": "Bale, in tasmiim mantiqiye.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I’m fully on board with this.",
+      "persian": "کاملا با این موضوع موافقم.",
+      "transliteration": "Kamelan ba in mozuu movaafiqam.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Agreed, let’s move forward now.",
+      "persian": "موافقم، بریم جلو همین الان.",
+      "transliteration": "Movaafiqam, berim jolo hamin alan.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I hear you, but I disagree.",
+      "persian": "حرفتو می‌فهمم، اما مخالفم.",
+      "transliteration": "Harfet ro mifahmam, amma mokhalefam.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "That’s a good idea, however.",
+      "persian": "ایده‌ی خوبی هست، ولی...",
+      "transliteration": "Ide-ye khoobi hast, vali...",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I agree, especially for this reason.",
+      "persian": "موافقم، به‌خصوص برای همین دلیل.",
+      "transliteration": "Movaafiqam, be khasus baraye hamin delil.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "No, I don’t think that’s fair.",
+      "persian": "نه، فکر نمی‌کنم عادلانه باشه.",
+      "transliteration": "Na, fekr nemikonam aadelanesh bashe.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I can handle the hard conversation",
+      "persian": "من می توانم گفتگوی سخت را مدیریت کنم",
+      "transliteration": "man mi taوانam GOftooghe sakht را moSHiRiat konam",
+      "category": "Strength",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I don’t fold when pressure rises",
+      "persian": "وقتی فشار بالا می رود، خم نمی شوم",
+      "transliteration": "vaghti faShar baala mi ro, Kham نمی shavam",
+      "category": "Strength",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "My voice is steady, not shaky",
+      "persian": "صدای من محکم و ثابت است، نه لرزان",
+      "transliteration": "saDA-ye man maHKam o saabet ast, na larzaan",
+      "category": "Strength",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I set boundaries, then stand by them",
+      "persian": "مرز می گذارم، بعد هم پشتش می ایستم",
+      "transliteration": "marz mi gozaaram, bad ham poshtesh mi ayestam",
+      "category": "Strength",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I ask for space without apology",
+      "persian": "فضا می خواهم، بدون عذرخواهی",
+      "transliteration": "faza mi Khaaham, bedoon ezr-khaahi",
+      "category": "Strength",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I move first, even if I'm nervous",
+      "persian": "حتی اگر نگرانم، اول حرکت می کنم",
+      "transliteration": "hatti agar nagaraanam, aval harakat mi konam",
+      "category": "Strength",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I let fear watch, not drive",
+      "persian": "می گذارم ترس نگاه کند، نه رانندگی",
+      "transliteration": "mi gozaram taras negaah konad, na raandegi",
+      "category": "Strength",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I’ll handle it, please relax.",
+      "persian": "انجامش می‌دهم، خیالت راحت.",
+      "transliteration": "anjamash midaham, KHIYALT RAHAΝ.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "What’s the goal of this meeting?",
+      "persian": "هدف این جلسه دقیقاً چیه؟",
+      "transliteration": "HEDEF IN JELSE Daqiqan CHIYE?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Let’s finalize the draft by EOD.",
+      "persian": "بیاید تا پایان امروز پیش‌نویس را نهایی کنیم.",
+      "transliteration": "BAYAD TA PAYAN EMROOZ Pishnvis Ra NAEHAYI Konim.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I received your message, thank you.",
+      "persian": "پیامت رو گرفتم، ممنون.",
+      "transliteration": "PAYAMET RO GERIFتم, MAMNUN.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Can you share the latest version?",
+      "persian": "می‌تونی آخرین نسخه رو بفرستی؟",
+      "transliteration": "MITUNI aKHARIN NEVESHO BEFRESTI?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I’ll confirm details after I check.",
+      "persian": "بعد از بررسی جزئیات رو تأیید می‌کنم.",
+      "transliteration": "BADE AZ BARRESI JozئیyAT RO TAyid Mikonam.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "We need this approved before shipping.",
+      "persian": "باید قبل از ارسال تأییدش کنیم.",
+      "transliteration": "BAYAD QABL AZ ERSAL TAyidash KONIM.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Come mingle, I made new games",
+      "persian": "بیا همدیگه رو ببینیم، من چندتا بازی جدید آوردم",
+      "transliteration": "Bia hamdige ro bebInim, man chend ta bazi JEdid avordam",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Music up, dance break time",
+      "persian": "موسیقی رو بیشتر کن، وقتِ رقصِ کوتاهه",
+      "transliteration": "Musiqi ro bishtar kon, vagt-e rags-e kutAhe",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Who’s ready for the raffle?",
+      "persian": "کی آماده قرعه کشیه؟",
+      "transliteration": "Ki A made qer‘e keShie?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I love your party setup, wow",
+      "persian": "خیلی خوشگل چیده بودی، واقعاً عالیه",
+      "transliteration": "Kheyli kHOshgel chide budi, vaqe‘an A liye",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Let’s take a toast to friends",
+      "persian": "بریم یه جام به سلامتیِ رفیقامون",
+      "transliteration": "Bari y e jam be salAmati-ye refiqa mUn",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Do you want spicy or mild?",
+      "persian": "می‌خوای تند باشه یا ملایم؟",
+      "transliteration": "M i Khay tond bashe ya malAym?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I brought homemade cookies, try one",
+      "persian": "من کلوچه‌های خونگی آوردم، یکی امتحان کن",
+      "transliteration": "Man goluShe-hAye khOngi avordam, yeki emtehAn kon",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Let’s agree on roles, not just dates.",
+      "persian": "بیایید فقط تاریخ نه، نقش‌ها را هم مشخص کنیم.",
+      "transliteration": "Biyâyid fqat tārikh na, nešše-hâ-râ ham mošakhas konim.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "What’s our plan if plans change fast?",
+      "persian": "اگر همه‌چیز سریع عوض شد، برنامه‌مان چیه؟",
+      "transliteration": "Agar hame-čiz sarī‘ avaz šod, barname-mân čie?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Can you confirm the meeting address?",
+      "persian": "می‌تونی آدرسِ دقیقِ محل رو تأیید کنی؟",
+      "transliteration": "Mitooni âdres-e dqiqe mahal ro ta‘yid koni?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I’ll handle the booking, you handle details.",
+      "persian": "من رزرو رو انجام می‌دم، تو جزئیات رو بررسی کن.",
+      "transliteration": "Man rezervo ro anjâm midam, tu jezziyât ro barresi kon.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Do we have to get there early?",
+      "persian": "لازم است زودتر برسیم یا نه؟",
+      "transliteration": "Lâzem ast zoodtar beresim yâ na?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "What’s the backup if the first idea fails?",
+      "persian": "اگه ایده اول جور نشد، گزینه جایگزین چیه؟",
+      "transliteration": "Agar īde aval jor nashod, gerezine jāygzīn čie?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "Let’s set a check-in point halfway.",
+      "persian": "بیایید وسط راه یک هماهنگی کوتاه داشته باشیم.",
+      "transliteration": "Biyâyid vasat râh yek hamâhangi-e kutâh dâšte bashim.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I make my morning playlist loud.",
+      "persian": "صبح آهنگم را با صدا روشن می‌کنم.",
+      "transliteration": "SabH aHangam ra ba SEda roshan mikonam.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I do a quick bathroom check.",
+      "persian": "یک چک سریعِ دستشویی می‌کنم.",
+      "transliteration": "Yek chek sariye dastesHUyi mikonam.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I take a short walk after lunch.",
+      "persian": "بعد از ناهار، یک پیاده‌روی کوتاه می‌کنم.",
+      "transliteration": "Ba'd az nAhaar, yek peyAde-ravie kutAH mikonam.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I keep my keys in one spot.",
+      "persian": "کلیدهایم را همیشه یک جای ثابت می‌گذارم.",
+      "transliteration": "KElid-haYam ra hamesh yek jAy-e thAbet migZaram.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I fill the sink with warm soapy water.",
+      "persian": "آبِ گرم و مایع ظرفشویی را توی سینک پر می‌کنم.",
+      "transliteration": "Aab-e garm o mAye zarfSHooi ra too-ye sink par mikonam.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I wipe my desk before I leave.",
+      "persian": "قبل از رفتن، میز کارم را تمیز می‌کنم.",
+      "transliteration": "Qabl az raftan, miz kAream ra tamiiz mikonam.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T06:21:34.506216"
+    },
+    {
+      "english": "I brew tea, let it steep slowly.",
+      "persian": "چای را دم می‌کنم، آروم زمان می‌دهم.",
+      "transliteration": "ChAy ra dAM mikonam, ARoome zamAn midaham.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T06:21:34.506216"
     }
   ],
-  "last_updated": "2026-12-15T10:35:21.811606"
+  "last_updated": "2026-12-16T06:21:34.506216"
 }
