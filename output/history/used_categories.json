@@ -1155,7 +1155,39 @@
     {
       "category": "Confidence",
       "date": "2026-12-16"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Courage",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Perseverance",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Motivation",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-17"
     }
   ],
-  "last_updated": "2026-12-16T21:32:25.150821"
+  "last_updated": "2026-12-17T18:15:08.165284"
 }

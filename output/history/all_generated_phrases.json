@@ -30935,7 +30935,399 @@
       "transliteration": "haq daaram bishtar bokhaaham",
       "category": "Confidence",
       "generated_at": "2026-12-16T21:32:25.124174"
+    },
+    {
+      "english": "I need to rebook my flight.",
+      "persian": "می‌خوام پروازم رو دوباره رزرو کنم.",
+      "transliteration": "mikhāham parvāzam ro dobare rezarv konam",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "My flight was canceled, what next?",
+      "persian": "پروازم کنسل شد، الان چی کار کنم؟",
+      "transliteration": "parvāzam kansel shod, alān chī kār konam",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "Is there a family rest area here?",
+      "persian": "اینجا اتاق استراحت خانوادگی هست؟",
+      "transliteration": "inja otāq estirāhat khāndegī hast",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "Can I check in online now?",
+      "persian": "الان می‌تونم آنلاین چک‌این کنم؟",
+      "transliteration": "alān mī تونam ānlāin chek-in konam",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I want to change my travel date.",
+      "persian": "می‌خوام تاریخ سفرم رو عوض کنم.",
+      "transliteration": "mikhāham tārīkh sefr-o ro avaz konam",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "Do you have a printer for boarding?",
+      "persian": "برای کارت پرواز پرینتر دارید؟",
+      "transliteration": "barāye kārt parvāz printar dārid",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "Where is the passport control line?",
+      "persian": "صف کنترل پاسپورت کجاست؟",
+      "transliteration": "saf kontrol-e pasport kojāst",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I can admit I need a break.",
+      "persian": "می‌توانم اعتراف کنم که یک استراحت لازم دارم.",
+      "transliteration": "mi تونم e' eteraf konam ke yek estehat lazem دارam",
+      "category": "Courage",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I’ll do it scared, not frozen.",
+      "persian": "ترسیده هم باشم، یخ نمی‌زنم و انجامش می‌دهم.",
+      "transliteration": "ترسیده ham باشam، یخ nemizanam va anjamesh midaham",
+      "category": "Courage",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I’ll ask for what I’m owed.",
+      "persian": "جرئت می‌کنم حقم را بخواهم.",
+      "transliteration": "jAra'at mikonam haqam را bokhāham",
+      "category": "Courage",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I’ll pause, then speak clearly.",
+      "persian": "مکث می‌کنم، بعدش واضح حرف می‌زنم.",
+      "transliteration": "meks mikonam، badaش vaZeh harf mizAnam",
+      "category": "Courage",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I’m brave enough to try again.",
+      "persian": "قدرتش را دارم که دوباره امتحان کنم.",
+      "transliteration": "ghodratash را دارam ke dobare emteHAn konam",
+      "category": "Courage",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I’ll report it, even if it hurts.",
+      "persian": "حتی اگر درد داشته باشد، پیگیری‌اش می‌کنم.",
+      "transliteration": "hati agar dard dashte bashad، pi giri ash mikonam",
+      "category": "Courage",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I won’t fake confidence, I’ll be honest.",
+      "persian": "خودم را قوی نشان نمی‌دهم، صادقانه جلو می‌روم.",
+      "transliteration": "khodam را govi neshan nemidaham، sAdqAne jolo miravam",
+      "category": "Courage",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I stop comparing, I feel free.",
+      "persian": "دیگه خودم رو با بقیه مقایسه نمی‌کنم، آزادترم.",
+      "transliteration": "DI-GEH KHO-DAM RO BA BEQ-BE MƏ- GA-YES-EH MIKONAM, A- ZA-DƏ-TƏRAM.",
+      "category": "Happiness",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I breathe slowly, my mind settles.",
+      "persian": "آروم نفس می‌کشم، ذهنم می‌نشیند.",
+      "transliteration": "A-RUM NA-FES MIKESHAM, ZƏH-NƏM MI-NESH-AND.",
+      "category": "Happiness",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "A small compliment from me counts.",
+      "persian": "یک تعریف کوچک هم از خودم می‌شنوم.",
+      "transliteration": "YEK TƏRIF KO CHƏK HAM AZ HO-DƏM MI-SHƏ-VAM.",
+      "category": "Happiness",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I drink slowly, it feels like care.",
+      "persian": "آهسته آب می‌خورم، انگار مراقبت می‌کنم.",
+      "transliteration": "A-HES-TE AB MI-KHO-RA, EN-GA-RƏ MO- QƏ- BƏT MIKONAM.",
+      "category": "Happiness",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I let go of control, I relax.",
+      "persian": "کنترل رو ول می‌کنم، ریلکس می‌شم.",
+      "transliteration": "KON-TROL RO VA-L MIKONAM, RILKS MI-SHAM.",
+      "category": "Happiness",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "My kindness returns when I need it.",
+      "persian": "وقتی نیاز دارم، مهربونی هم برمی‌گرده.",
+      "transliteration": "VƏQ-TI NƏ-YAZ DA-RAM, MEH- RƏ-BO- NI HAM BƏR-MI-GƏR-DE.",
+      "category": "Happiness",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I take a pause and soften.",
+      "persian": "یه مکث کوتاه می‌کنم، نرم‌تر می‌شم.",
+      "transliteration": "YE MEKXS KO-Tاه MIKONAM, NƏRM-TƏR MI-SHAM.",
+      "category": "Happiness",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "Is there a deposit for the room?",
+      "persian": "آیا برای رزرو اتاق، مبلغ ودیعه می‌گیرند؟",
+      "transliteration": "Ayaa baraye rezarve otagh, mablagh vediae migirand?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "How do I get the Wi Fi access?",
+      "persian": "برای دسترسی به وای فای، چطور اقدام کنم؟",
+      "transliteration": "Baraye dastresi be vaay faaee, chetor aegaam konam?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "Can I get a late checkout option?",
+      "persian": "می‌شود برای تمدید ساعت خروج هم کمک کنید؟",
+      "transliteration": "Mishavad baraye tamdid saate khorooj ham komak konid?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "Do you have rooms for families?",
+      "persian": "آیا اتاق خانوادگی هم دارید؟",
+      "transliteration": "Aya otagh khanewadeegi ham daarid?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "Is breakfast available without coffee?",
+      "persian": "آیا صبحانه بدون قهوه هم دارند؟",
+      "transliteration": "Aya sabahane bedone ghahve ham daarand?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "What’s the quiet hours policy here?",
+      "persian": "سیاست ساعت‌های سکوت در اینجا چیست؟",
+      "transliteration": "Siyasate saat-haye sokoot dar injaa chist?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "Can I pay in cash at checkout?",
+      "persian": "موقع تسویه، می‌شود نقدی پرداخت کنم؟",
+      "transliteration": "Mowqe tasjee, mishe naqdi pardakht konam?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I can endure this, step by step.",
+      "persian": "می‌توانم این را تحمل کنم، قدم‌به‌قدم.",
+      "transliteration": "miy-AVANam in ra taal-loM konam, qadam-be-qadam.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "Hard day, same mission, I stay.",
+      "persian": "روزِ سخت، همان مأموریت، می‌مانم.",
+      "transliteration": "ruze SAKHT, haman maMORiyyat, mi-MAman.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I keep going, even without energy.",
+      "persian": "ادامه می‌دهم، حتی وقتی انرژی ندارم.",
+      "transliteration": "eDAME mi-deham, haTti vAQti enER-ji nADAram.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "When I stumble, I learn and continue.",
+      "persian": "وقتی زمین می‌خورم، یاد می‌گیرم و ادامه می‌دهم.",
+      "transliteration": "vaghti zeMIN mi-xoram, yaad mi-GIRAM va eDAME mi-deham.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I refuse to quit on a bad hour.",
+      "persian": "با یک ساعتِ بد، دست از کار نمی‌کشم.",
+      "transliteration": "ba yek Saat-e BAD, dast az kaAR nmi-kaSHAM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I don't wait for perfect timing.",
+      "persian": "منتظرِ زمانِ کامل نمی‌مانم.",
+      "transliteration": "monTEZer-e zamAN-e kaMEL nmi-MA-nam.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I move anyway, even messy and slow.",
+      "persian": "باز هم حرکت می‌کنم، حتی اگر شلوغ و کند باشد.",
+      "transliteration": "baz ham haRakat mi-konam, haTti agAR SHO-luGh va kaND baSHAD.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I take a late afternoon nap.",
+      "persian": "بعدازظهر دیر وقت یک چرت کوتاه می زنم.",
+      "transliteration": "bADez-zaman Deyr vaQt yek chert kOtAh mizAnam",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I do yoga in the morning.",
+      "persian": "صبح ها یوگا کار می کنم.",
+      "transliteration": "sobhA yOga kAr mikonam",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I swim for fun, not fitness.",
+      "persian": "برای تفریح شنا می کنم، نه برای تناسب اندام.",
+      "transliteration": "barAye tafaRRoj shenA mikonam, na barAye tenAsobe andAm",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I play soccer at the park.",
+      "persian": "تو پارک فوتبال بازی می کنم.",
+      "transliteration": "to pArk foTball bAzI mikonam",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I bake cookies when I need comfort.",
+      "persian": "وقتی دلم آرامش می خواهد، کلوچه می پزم.",
+      "transliteration": "vaghtI delam ArAmesh miXAhad, koloUche mi-pazam",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I try new cafés and people-watch.",
+      "persian": "می روم کافه های تازه، و مردم را تماشا می کنم.",
+      "transliteration": "mi-ravam kAfeh-hAye tAze, va mardom rA tَemAshA mikonam",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I join weekend pick-up basketball games.",
+      "persian": "آخر هفته توی بازی های بسکتبال دوستانه شرکت می کنم.",
+      "transliteration": "akhare hafte tOye bAzihAye bAsketbAl doostAne sherkat mikonam",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I’m starting, not waiting for motivation.",
+      "persian": "من شروع می‌کنم، نه اینکه منتظر انگیزه بمانم.",
+      "transliteration": "man shoru mikonam, na entezar-e angize beh man",
+      "category": "Motivation",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I do it because I decided.",
+      "persian": "من انجامش می‌دهم چون تصمیم گرفتم.",
+      "transliteration": "man anjamesh midaham chun tasmim gereftam",
+      "category": "Motivation",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "Small pressure, big motion, today.",
+      "persian": "فشارِ کم، حرکتِ بزرگ، همین امروز.",
+      "transliteration": "feshar-e kam, harekat-e bozorg, hamin emrooz",
+      "category": "Motivation",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I break it down into moments.",
+      "persian": "این را به لحظه‌های کوچک تقسیم می‌کنم.",
+      "transliteration": "in ra be lahzhehay-e koochak taseq mikonam",
+      "category": "Motivation",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I choose the next right thing.",
+      "persian": "انتخاب می‌کنم کار درستِ بعدی چیست.",
+      "transliteration": "entekhab mikonam kar-e dorost-e badli chist",
+      "category": "Motivation",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "My only goal is to begin.",
+      "persian": "تنها هدف من این است که شروع کنم.",
+      "transliteration": "tanha hefz-e man in ast ke shoru konam",
+      "category": "Motivation",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I make it visible, then I act.",
+      "persian": "کار را جلوی چشمم می‌آورم، بعدش عمل می‌کنم.",
+      "transliteration": "kar ra jalv-e cheshmam miavaramm, badash amal mikonam",
+      "category": "Motivation",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "Mom, can we talk for a minute?",
+      "persian": "مامان، میشه یک دقیقه حرف بزنیم؟",
+      "transliteration": "MAA-jaan, mishe yek Daqi-qa harf bezan im?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "Dad, where should I put these?",
+      "persian": "بابا، اینا رو کجا بذارم؟",
+      "transliteration": "BAA-jaa, inaa ro ko-ja bazaar-am?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I brought extra batteries for the TV.",
+      "persian": "برای تلویزیون باتری اضافه آوردم.",
+      "transliteration": "BARAA-je tele-ziy-oon baTAR-ee ezAA-fe aar-dam.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "Could you help me hang this picture?",
+      "persian": "میشه کمکم کنی این تابلو رو نصب کنم؟",
+      "transliteration": "Mis-he ko-makam ke-ni in TAB-lo ro nesb koni?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "The hallway light is flickering again.",
+      "persian": "چراغ راهرو دوباره چشمک می‌زنه.",
+      "transliteration": "CHeraagh raah-ro do-baa-re chesh-mak me-zane.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "Let’s book a family visit this weekend.",
+      "persian": "بیایید این آخر هفته یه دیدار خانوادگی بچینیم.",
+      "transliteration": "BIA-yid in aa-kh-rafte yek dID-aare khaa-navaa-de be-chein-im.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "Who’s coming to dinner besides us?",
+      "persian": "غیر از ما کی دیگه برای شام میاد؟",
+      "transliteration": "Gheyr az maa ki di-GE baraye shaam mi-aa?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T18:15:08.143418"
     }
   ],
-  "last_updated": "2026-12-16T21:32:25.124174"
+  "last_updated": "2026-12-17T18:15:08.143418"
 }
