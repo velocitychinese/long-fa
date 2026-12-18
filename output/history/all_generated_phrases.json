@@ -31327,7 +31327,399 @@
       "transliteration": "Gheyr az maa ki di-GE baraye shaam mi-aa?",
       "category": "Family & Home",
       "generated_at": "2026-12-17T18:15:08.143418"
+    },
+    {
+      "english": "I’m choosing hope over worry",
+      "persian": "من امید را از نگرانی انتخاب می‌کنم",
+      "transliteration": "man OMID ra az nigARANI entekhab mi-konam",
+      "category": "Hope",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Hope helps me face today",
+      "persian": "امید کمکم می‌کند امروز را ببینم",
+      "transliteration": "OMID komakam mi-kone emruz ra bebinam",
+      "category": "Hope",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I will call it hope",
+      "persian": "می‌گذارم اسمش را امید بگذارم",
+      "transliteration": "mi-guzaram ESMesh ra OMID be-gzarAm",
+      "category": "Hope",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Hope feels possible right now",
+      "persian": "امید همین الان شدنی است",
+      "transliteration": "OMID hamin alan SHODNI ast",
+      "category": "Hope",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I keep one small promise to hope",
+      "persian": "به امید یک قول کوچک می‌دهم",
+      "transliteration": "be OMID yek gol POSh kecil mi-deham",
+      "category": "Hope",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Even silence can hold hope",
+      "persian": "حتی سکوت هم می‌تواند امید داشته باشد",
+      "transliteration": "hati sekut ham mi-tavanad OMID dashte bashad",
+      "category": "Hope",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I let hope come in waves",
+      "persian": "امید را مثل موج‌ها وارد دلم می‌کنم",
+      "transliteration": "OMID ra mesle moJEha vared delam mi-konam",
+      "category": "Hope",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Morning air is so crisp today.",
+      "persian": "هوای صبح امروز خیلی خنک و تیز است.",
+      "transliteration": "hAVAYE SOBH EMROOZ kheili KHENOK va tIZ ast",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Looks like clear skies will last.",
+      "persian": "انگار آسمان صاف تا آخرش دوام می‌آورد.",
+      "transliteration": "angAR aseMAN SAAF ta akrash DOOM mI-ovarَد",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "It feels like fall is here.",
+      "persian": "انگار فصل پاییز رسیده.",
+      "transliteration": "enGaar FASLE PAYIZ residE",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "The heat is gentle, thankfully.",
+      "persian": "این گرما خوشبختانه ملایم است.",
+      "transliteration": "in GARMA KHOSHBAKHTAne MALAYEM ast",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I love this steady, quiet breeze.",
+      "persian": "این نسیمِ ثابت و آروم خیلی دوست‌داشتنیه.",
+      "transliteration": "in NESIM-E VAJEB va AROM kheili doost-dASHTaniye",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Did you hear that distant thunder?",
+      "persian": "صدای رعدِ دوردست رو شنیدی؟",
+      "transliteration": "sedaye ra'd-e dORDOSt ro SHenidi?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Traffic haze is making it blurry.",
+      "persian": "این مهِ ترافیک، شهر رو تار کرده.",
+      "transliteration": "in MEH-e TARAFIK, SHAHR ro TAr KARDE",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I’ll wait, calmly, until it’s clear.",
+      "persian": "صبر می‌کنم، آروم، تا مشخص بشه.",
+      "transliteration": "sabr mikonam, arum, ta mosajjash beshe.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Let’s pause, then try again later.",
+      "persian": "بیایید مکث کنیم، بعداً دوباره امتحان کنیم.",
+      "transliteration": "biyed be maces konim, badan dobare emtehan konim.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Trust the timing, not just the urge.",
+      "persian": "به زمان‌بندی اعتماد کن، نه فقط به هوسش.",
+      "transliteration": "be zaman-bandi etemad kon, na faghat be hovseshe.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Slow is safe, especially right now.",
+      "persian": "آروم رفتن امنه، مخصوصاً همین الان.",
+      "transliteration": "arum raftan amne, mosakhkasan hamin alan.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "We can breathe through this moment.",
+      "persian": "می‌تونیم از این لحظه نفس عمیق بکشیم.",
+      "transliteration": "mitunim az in lahze nafas e omiq bekeshim.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I won’t rush, I’ll choose the right time.",
+      "persian": "عجله نمی‌کنم، وقت درست رو انتخاب می‌کنم.",
+      "transliteration": "ajale nemikonam, vaghte dorost ro entekhab mikonam.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Give it a chance to settle.",
+      "persian": "بذار جا بیفته، بعد تصمیم بگیریم.",
+      "transliteration": "bedar ja biyofte, bad az tasamim begirim.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Hi, I need to reach you.",
+      "persian": "سلام، می‌خواستم بهت زنگ بزنم.",
+      "transliteration": "Salam, MI-khoastam baat zeng bezanam.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I’m calling about the invoice, quick.",
+      "persian": "دارم درباره فاکتور زنگ می‌زنم، سریع.",
+      "transliteration": "DARAM baraaye faaktoR zeng mizanam, SAREE‘.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Can we schedule a call tomorrow?",
+      "persian": "می‌شه برای فردا تماس تلفنی هماهنگ کنیم؟",
+      "transliteration": "Mishe baraye FErdaa taas malam telefonI HAMAanG konim?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Sorry, wrong number. My bad.",
+      "persian": "ببخشید، شماره اشتباهه، تقصیر من بود.",
+      "transliteration": "Bebakhshid, SHomaar-e eshtebahe, Taqseer-e man bood.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Thanks for calling me back.",
+      "persian": "ممنون که برگشتی تماس گرفتی.",
+      "transliteration": "Mamnoon ke baRgashTi taas gerefti.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I just texted you the details.",
+      "persian": "همین الان جزئیات را برات پیام دادم.",
+      "transliteration": "Hamin alan Joz’iyaat ra barat peyaam daadam.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Could you answer when you see this?",
+      "persian": "می‌تونی وقتی اینو دیدی جواب بدی؟",
+      "transliteration": "Mitooni vaghti Eno didi JAVAB badi?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I feel content, just for now.",
+      "persian": "الان فقط حسِ رضایت دارم.",
+      "transliteration": "alan feyz-e rezayat دارم",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I’m feeling a little bitter today.",
+      "persian": "امروز یه کم تلخ‌ام.",
+      "transliteration": "emruz yek kam TOLH-th-aam",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I can’t shake this worry.",
+      "persian": "نمی‌تونم این نگرانی رو از سرم بندازم.",
+      "transliteration": "nemitunam in negarani-ro az sar-am BENDAZAM",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I’m restless, like I need to move.",
+      "persian": "بی‌قرارم، انگار باید راه بیفتم.",
+      "transliteration": "bi-qararam, angar bayad rah بیفتم",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "That news made me freeze.",
+      "persian": "وقتی اون خبر رو شنیدم، یخ زدم.",
+      "transliteration": "vaghti on khabar رو shenidam, YAKH زدَم",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I feel protective of the people I love.",
+      "persian": "حسِ محافظت دارم از آدم‌هایی که دوست دارم.",
+      "transliteration": "hase mohaFezat دارم az adam-hayi ke doost daram",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I’m relieved, but still on edge.",
+      "persian": "آروم شدم، ولی هنوز تهِ دلش نگرانم.",
+      "transliteration": "aroum shodam, vali hanoz ته-dilash nEgaran-am",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Thank you for your steady presence.",
+      "persian": "ممنون که کنارِ من بودی، همیشه.",
+      "transliteration": "Mamnoon ke kenaar-e man budi, hameeshe.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I’m grateful for your patience with me.",
+      "persian": "ممنونم از صبرِ تو با من.",
+      "transliteration": "Mamnunam az sabr-e to ba man.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Thank you for choosing kindness today.",
+      "persian": "ممنون که امروز مهربانی رو انتخاب کردی.",
+      "transliteration": "Mamnoon ke emrooz mehrabooni ro entekhab kardi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Your support made me feel safe.",
+      "persian": "حمایتِ تو باعث شد احساسِ امنیت کنم.",
+      "transliteration": "Hemaayat-e to baaes shod ehsaas-e amniyat konam.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I appreciate your calm, practical help.",
+      "persian": "ممنون، کمکِ آروم و کاربردیِ تو.",
+      "transliteration": "Mamnoon, komak-e aroom va karbordi-ye to.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Thanks for speaking up for me.",
+      "persian": "ممنون که ازم دفاع کردی.",
+      "transliteration": "Mamnoon ke azam defaa kardi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I feel lighter, because of you.",
+      "persian": "سبک شدم، چون تو بودی.",
+      "transliteration": "Sakhtam? nah, sabok shodam, choon to budi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I make room for better days",
+      "persian": "جا برای روزهای بهتر باز می‌کنم",
+      "transliteration": "Ja baraye rooz haye behtar baz miko_m.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I invest in myself, quietly",
+      "persian": "آرام خودم را سرمایه‌گذاری می‌کنم",
+      "transliteration": "Arom khodam ra sar maye_go_zari mikonam.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "One hard task, then I rest",
+      "persian": "یک کار سخت، بعدش استراحت می‌کنم",
+      "transliteration": "Yek kar sAKht, badesh esterahat mikonam.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I ask for clarity, not control",
+      "persian": "شفافیت می‌خواهم، نه کنترل",
+      "transliteration": "Shafafiyat mikha_ham, na kontrol.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I turn setbacks into data",
+      "persian": "شکست‌ها را تبدیل به داده می‌کنم",
+      "transliteration": "Shekast_ha ra tabdil be da_de mikonam.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Today I grow by showing up",
+      "persian": "امروز با حضورم رشد می‌کنم",
+      "transliteration": "Emrooz ba hozo_ream roshd mikonam.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I practice the next small move",
+      "persian": "تمرین می‌کنم، قدم بعدی کوچک است",
+      "transliteration": "Tamrin mikonam, qadam ba_d nazdak ast.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Are we going on a second date?",
+      "persian": "میشه برای قرار دوم هم برنامه بچینیم؟",
+      "transliteration": "mISHه barāye qarār dovvom ham barname bechINim?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "What kind of mood do you like?",
+      "persian": "دوست داری امروز چه فضایی داشته باشیم؟",
+      "transliteration": "dust dāri emrŪz che fazĀYī dāshtE bāshim?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I brought something small for you.",
+      "persian": "یه چیز کوچیک برات آوردم.",
+      "transliteration": "ye chIz koochIk barāt āvordam.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Can I kiss you, just once?",
+      "persian": "میشه یه بار فقط، ببوسمت؟",
+      "transliteration": "mIShe ye bār fAqat, bebosmat?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "Let’s meet where we feel comfortable.",
+      "persian": "بریم جایی که راحتیم، همونجا همدیگه رو می‌بینیم.",
+      "transliteration": "berim jāYī ke rāhtim, hamŪnJā hamdeyگe ro mībInim.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "You make ordinary moments feel romantic.",
+      "persian": "با تو حتی لحظه‌های عادی هم عاشقونه میشه.",
+      "transliteration": "bā to hatī laHzehā-ye ʿĀdī ham ʿĀsheqāne mIshE.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T18:00:30.586166"
+    },
+    {
+      "english": "I love your honesty, it turns me on.",
+      "persian": "راست‌گویی‌ت روم تاثیر می‌ذاره، جوری که دلم گرم میشه.",
+      "transliteration": "rāst-gooyī-ət rū-ye tAthIr mI-dahad, Joorī ke delam gARM mIshE.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T18:00:30.586166"
     }
   ],
-  "last_updated": "2026-12-17T18:15:08.143418"
+  "last_updated": "2026-12-18T18:00:30.586166"
 }
