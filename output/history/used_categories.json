@@ -1283,7 +1283,39 @@
     {
       "category": "Asking for Directions",
       "date": "2026-12-19"
+    },
+    {
+      "category": "Success",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-20"
     }
   ],
-  "last_updated": "2026-12-19T17:29:00.626376"
+  "last_updated": "2026-12-20T17:37:58.052663"
 }

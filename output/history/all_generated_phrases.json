@@ -32503,7 +32503,399 @@
       "transliteration": "nazdik-tarin istgah baray-e piyade shodan kojast?",
       "category": "Asking for Directions",
       "generated_at": "2026-12-19T17:29:00.603176"
+    },
+    {
+      "english": "Define success before the work starts",
+      "persian": "موفقیت را قبل از شروع کار تعریف کن،",
+      "transliteration": "movaFFEqiat ra qabl az shoru'e kar ta'rif kon,",
+      "category": "Success",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Write one rule for your week",
+      "persian": "یک قانون ساده برای هفته‌ات بنویس،",
+      "transliteration": "yek qaanun-e sade baraye hafta'at benvis,",
+      "category": "Success",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Start with questions, not assumptions",
+      "persian": "با سوال شروع کن، بعد فرض نکن،",
+      "transliteration": "ba soal shoru kon, bad farz n,",
+      "category": "Success",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Do it scared, then breathe",
+      "persian": "می‌ترسی هم انجام بده، نفس عمیق بکش،",
+      "transliteration": "miTarsi ham anjaam bede, nafas-e amiq bekesh,",
+      "category": "Success",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Make obstacles prove you wrong",
+      "persian": "بگذار مانع‌ها ثابت کنند که اشتباه می‌کنی،",
+      "transliteration": "bagzar maan'e ha esbat konand ke eshtebah mi_koni,",
+      "category": "Success",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Choose the hardest helpful thing first",
+      "persian": "سخت‌ترین کارِ مفید را اول انتخاب کن،",
+      "transliteration": "seKhTarin kaar-e mofid ra aval entekhab kon,",
+      "category": "Success",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Use a timer to beat procrastination",
+      "persian": "با تایمر جلو برو، عقب نیفت،",
+      "transliteration": "ba TAImar jelo berev, aqab Nefet,",
+      "category": "Success",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Does this bus stop at the hospital?",
+      "persian": "این اتوبوس جلوی بیمارستان هم توقف می‌کند؟",
+      "transliteration": "In aatobus jalavi b ham tavaqquf mikonad?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "How do I read this route sign?",
+      "persian": "از این تابلو مسیر چطور می‌فهمم کجا می‌رود؟",
+      "transliteration": "Az in tablo masir chotor mifahmam koja mivaro?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Is there a ticket inspector on board?",
+      "persian": "روی اتوبوس مأمور کنترل بلیت هست؟",
+      "transliteration": "Roo-ye aatobus mamur-e kontrol-e bilet hast?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Where is the nearest elevator for access?",
+      "persian": "نزدیک‌ترین آسانسور برای دسترسی کجاست؟",
+      "transliteration": "Nazdiktarin asansor baraye dastresi kojast?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Can I pay for my child too?",
+      "persian": "می‌شود برای بچه‌ام هم جداگانه حساب کرد؟",
+      "transliteration": "Mishe baraye bebe-am ham jodagane hesab kardan?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Do you accept cash at the station?",
+      "persian": "در ایستگاه می‌توانم نقدی پرداخت کنم؟",
+      "transliteration": "Dar istgah mivanim naqdī pardakht konam?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "What’s the next stop after this one?",
+      "persian": "بعد از این ایستگاه، ایستگاه بعدی کدام است؟",
+      "transliteration": "Baad az in istgah, istgah-e ba'di kodam ast?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Call an ambulance for me now",
+      "persian": "برایم همین الان آمبولانس خبر کنید",
+      "transliteration": "barāye man hamin alan āmbulāns khebar konid",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "I need help, I can’t breathe",
+      "persian": "کمکم کنید، نفس‌ام بند آمده",
+      "transliteration": "kamakam konid, nafs-am band āmade",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "My chest hurts, it’s spreading",
+      "persian": "دلم درد می‌کند، داره پخش می‌شه",
+      "transliteration": "dard-e delam mikone, dāre pakhsh mishe",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "I’m having trouble breathing lying down",
+      "persian": "وقتی دراز می‌کشم، نفس کشیدن سخت می‌شود",
+      "transliteration": "vaghti darāz mikesham, nafs keshidan sakht mishavad",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "I swallowed something sharp by accident",
+      "persian": "تصادفی یه چیز تیز قورت دادم",
+      "transliteration": "tesādofi ye chiz tiz ghor t dādam",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "My mouth is bleeding, help me",
+      "persian": "دهانم خونریزی می‌کند، کمکم کنید",
+      "transliteration": "dehānam khonrizi mikonad, komakam konid",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "I can’t wake my friend up",
+      "persian": "نمی‌تونم دوستم رو بیدار کنم",
+      "transliteration": "nemitonam dose-tam ro bidār konam",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "I write it, then I follow.",
+      "persian": "می‌نویسمش، بعد راهش را می‌روم.",
+      "transliteration": "mii nevisamash, bad rahe sh ra mi ravam",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "What’s my هدف today, really?",
+      "persian": "هدفم امروز، واقعاً چیست؟",
+      "transliteration": "hədəf-am emruz, vaqa'an chiist",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "I choose one intention, quietly.",
+      "persian": "یک نیتِ روشن انتخاب می‌کنم، آروم.",
+      "transliteration": "yek niyat-e roshan entekhab mi konam, aroom",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "I make time for my هدف.",
+      "persian": "برای هدفم وقت می‌گذارم، همین امروز.",
+      "transliteration": "baraye hədəf-am vaqt mi guzar am, hamiin emruz",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "My هدف stays in my calendar.",
+      "persian": "هدفم حتی توی تقویم هم می‌ماند.",
+      "transliteration": "hədəf-am hatti ghohvim ham mi manad",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "I ask, then I act on why.",
+      "persian": "می‌پرسم، بعد بر اساس چرایم حرکت می‌کنم.",
+      "transliteration": "mi porsam, bad bar asase cheraam harakat mi konam",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "I stop scrolling, and choose meaning.",
+      "persian": "اسکرول را قطع می‌کنم، بعد معنا را انتخاب می‌کنم.",
+      "transliteration": "eskerol ra qate mi konam, bad mana ra entekhab mi konam",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "What payment methods do you take?",
+      "persian": "چه روش‌های پرداخت قبول می‌کنید؟",
+      "transliteration": "Che ROOSh-hāye PARDĀKHT QABOOL MIKONID?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Is there a tax included in price?",
+      "persian": "مالیات داخل قیمت هست؟",
+      "transliteration": "Māliyāt dākh.EL QIMAT HAST?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Can I see the product up close?",
+      "persian": "می‌تونم نزدیکش رو ببینم؟",
+      "transliteration": "Mitoonam NAZDIK-esh ro BIBINAM?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Does it come with batteries?",
+      "persian": "باتری هم داخلش هست؟",
+      "transliteration": "BĀTRi HAM dākhlesh HAST?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Is this price for one piece only?",
+      "persian": "این قیمت برای یک عدد است؟",
+      "transliteration": "In GHIMAT barāye yek ADAD AST?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Can you show cheaper alternatives?",
+      "persian": "می‌شه گزینه‌های ارزون‌تر نشون بدید؟",
+      "transliteration": "Mishe GOZINE-hāye ERZOON-TAR neshon BEDID?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Is it returnable if I change my mind?",
+      "persian": "اگر پشیمون شدم، پس می‌گیرید؟",
+      "transliteration": "Agar poshimoon SHODAM, pas migirid?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Let’s choose the goal for today",
+      "persian": "بیا هدف امروز رو مشخص کنیم.",
+      "transliteration": "biA hadaf-e emruz ro moShakhas konim.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "What’s our best first step, really?",
+      "persian": "واقعاً اولین قدم بهترینمون چیه؟",
+      "transliteration": "vaqeAn avvalin qadam behtarinmon chie?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "I’ll draft a calendar, you review",
+      "persian": "من یه تقویم براتون می‌چینم، شما بررسی کنید.",
+      "transliteration": "man ye taqvim baratun miChinam, shoma barresi konid.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Let’s set a deadline we can meet",
+      "persian": "بیا یه ضرب‌العجل بگذاریم که بشه انجامش داد.",
+      "transliteration": "bA biA ye zarb-ol-ajl begozArim ke beshe anjamesh dad.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Which task do you want to lead?",
+      "persian": "دوست داری کدوم کار رو تو دست بگیری؟",
+      "transliteration": "dAri kodom kAr tu dast begiri?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Do we need supplies or subscriptions?",
+      "persian": "لازم هست خرید کنیم یا اشتراک داشته باشیم؟",
+      "transliteration": "lAzem hast kharid konim yA eshteRak dashte bashim?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "What’s the fastest way to confirm?",
+      "persian": "سریع‌ترین راه برای قطعی کردنش چیه؟",
+      "transliteration": "sariAin tarin rAh barAye qatEi kardanesh chie?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "What’s your name, sorry, I forgot?",
+      "persian": "اسم‌تان چیه، ببخشید، یادم رفت.",
+      "transliteration": "Esme-tan chie, BABBESHID, yâdam raft.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "How are you doing, honestly?",
+      "persian": "واقعاً حال‌تون چطوره؟",
+      "transliteration": "VAQEAN hâl-e-tun chetore?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Can we shake hands, please?",
+      "persian": "میشه دست بدیم، لطفاً؟",
+      "transliteration": "MIshe dast bedim, lotfan?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "I’m glad you could make it.",
+      "persian": "خوشحالم که تونستید بیاید.",
+      "transliteration": "Khosh- hâlam ke tonestid biyâid.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Do you want to grab a seat?",
+      "persian": "دوست دارید بریم یه جای بنشینیم؟",
+      "transliteration": "Doust dârid berim ye jâ-ye beneshinim?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Have you been to this place before?",
+      "persian": "تا حالا اینجا اومدید؟",
+      "transliteration": "Tâ hâlâ inja OOM-did?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "That sounds fun, tell me how.",
+      "persian": "چه جالب، بگو چطور انجامش می‌دی.",
+      "transliteration": "Che jâleb, begoo chETOR anjâmesh midí.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Could you share your availability today?",
+      "persian": "می‌شود زمان‌های آزاد امروزتان را بفرمایید؟",
+      "transliteration": "Miseh zamanhaye azad emruzatan ra befarmayid?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "I need access to the shared drive.",
+      "persian": "برای کار به دسترسی به درایو مشترک نیاز دارم.",
+      "transliteration": "Baraye kar be dastresi be draive moshtarak niaz daram.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Please confirm the correct recipient list.",
+      "persian": "لطفا فهرست گیرندگان درست را تأیید کنید.",
+      "transliteration": "Lotfan fehrast geirandegan dorost ra taeid konid.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Can we align on the priorities for today?",
+      "persian": "می‌توانیم روی اولویت‌های امروز هماهنگ شویم؟",
+      "transliteration": "Mitoonim ruye olaviyat-haye emruz hamedanesh shavim?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Let’s book a room for the call.",
+      "persian": "بیایید یک اتاق برای تماس رزرو کنیم.",
+      "transliteration": "Biayid yek otagh baraye mas direktor rezervo konim.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "Can you send the file in PDF format?",
+      "persian": "می‌شود فایل را به صورت PDF بفرستید؟",
+      "transliteration": "Miseh fayl ra be soorat PDF befrestid?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-20T17:37:58.028473"
+    },
+    {
+      "english": "What’s the fastest way to get approval?",
+      "persian": "سریع‌ترین راه برای گرفتن تأیید چیست؟",
+      "transliteration": "Sari’tarin rah baraye gereftan tayeid chist?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-20T17:37:58.028473"
     }
   ],
-  "last_updated": "2026-12-19T17:29:00.603176"
+  "last_updated": "2026-12-20T17:37:58.028473"
 }
