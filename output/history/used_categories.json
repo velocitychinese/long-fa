@@ -1539,7 +1539,39 @@
     {
       "category": "Confidence",
       "date": "2026-12-27"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Balance",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Perseverance",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-28"
     }
   ],
-  "last_updated": "2026-12-27T18:23:05.115602"
+  "last_updated": "2026-12-28T23:13:14.420576"
 }
