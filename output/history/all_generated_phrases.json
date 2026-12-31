@@ -36815,7 +36815,399 @@
       "transliteration": "mi-bakhsham, ama faseleam ra nigeh midaram.",
       "category": "Forgiveness",
       "generated_at": "2026-12-30T20:03:39.175086"
+    },
+    {
+      "english": "Sorry, I missed you. Call when free.",
+      "persian": "ببخشید، جا انداختم. هر وقت آزاد بودی زنگ بزن.",
+      "transliteration": "Bebakhshid, jâ andâkhtam. Har vaqt âzâd boodi zang bezan.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I got cut off, can we retry?",
+      "persian": "وسطش قطع شد، دوباره می‌تونی تماس بگیری؟",
+      "transliteration": "Vasatash qot shod, dobare mitooni tamâs begiri?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Are you near your phone right now?",
+      "persian": "الان نزدیک گوشیت هستی؟",
+      "transliteration": "Alân nazdike gusit hasti?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I’m sending a voice note now.",
+      "persian": "الان یه ویس می‌فرستم.",
+      "transliteration": "Alân ye veis mifrestam.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Quick question, are you free for a minute?",
+      "persian": "یه سوال کوتاه، یه دقیقه وقت داری؟",
+      "transliteration": "Ye soal kootâh, ye daghighe vaght dâri?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Did you get my call, or not yet?",
+      "persian": "تماسم رو دیدی، یا هنوز نه؟",
+      "transliteration": "Tamâsom ro didi, yâ hanuz na?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I just called, it went to voicemail.",
+      "persian": "همین الان زنگ زدم، رفت روی ضبط پیام.",
+      "transliteration": "Hamin alan zang zadam, raft rooye zabt peyâm.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Stop scrolling, tell me the tea",
+      "persian": "بسه اسکرول کردن، بگو چی شده",
+      "transliteration": "bese eskerol kardan, begoo chi shode",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "You’re being shady, what’s up?",
+      "persian": "داری ادا درمیاری، چی شده؟",
+      "transliteration": "dari ada midyari, chi shode?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "No way, that’s actually wild",
+      "persian": "وای نه، این دیگه عجیبه",
+      "transliteration": "vai na, in digar ajibe",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I can’t believe you just ghosted",
+      "persian": "باورم نمی‌شه، همینجوری غیب شدی",
+      "transliteration": "bavaram nemishe, hamin jori gheyeb shodi",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "That’s my fault, I missed it",
+      "persian": "حق با توئه، من جا انداختم",
+      "transliteration": "haq ba tuohe, man ja endakhtam",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Let’s keep it chill today",
+      "persian": "امروز بذار راحت باشیم",
+      "transliteration": "emrooz bazar rahat bashim",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "You owe me, don’t ignore it",
+      "persian": "حقت بود، ولش نکن",
+      "transliteration": "heght bood, vlesh nakon",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I warm up, then I earn it",
+      "persian": "گرم می‌کنم، بعدش حقش را می‌گیرم",
+      "transliteration": "garm mikoName, badash haqesh ro migiram",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Keep your core tight, not tense",
+      "persian": "کورت را سفت نگه دار، نه اینکه منقبضِ زیاد شود",
+      "transliteration": "kort ro saft negah dar, na inke monaqez-e ziyad shavad",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Exhale through the hardest part",
+      "persian": "همزمان با سخت‌ترین بخش، بازدم را انجام بده",
+      "transliteration": "hamzamAn ba sakht-tarIn bakhsh, bazdam ro anjam bedeh",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I track form, not just time",
+      "persian": "فرم را دنبال می‌کنم، نه فقط زمان را",
+      "transliteration": "form ro donbal mikonam, na faghat zaman ro",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Walk tall and let hips follow",
+      "persian": "صاف راه برو، بگذار لگن هم همراه شود",
+      "transliteration": "saf rah boro, bazar legan ham hamrah shavad",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I finish with stretches that feel good",
+      "persian": "آخرش کشش‌هایی می‌زنم که واقعاً خوب حس می‌شن",
+      "transliteration": "akhresh kesheshAi mizanam ke vaqeAn khoob hess mishan",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I slow down at every turn",
+      "persian": "در هر چرخش سرعت را کم می‌کنم",
+      "transliteration": "dar har charkhesh soorat ro kam mikonam",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I’m letting joy be loud.",
+      "persian": "دارم شادی را بلند بلند می‌پذیرم.",
+      "transliteration": "daram SHADI ra boland boland mīparēram.",
+      "category": "Joy",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "My heart feels roomy today.",
+      "persian": "امروز دلم جا و مکان دارد.",
+      "transliteration": "emruz DELAM ja va makān dārad.",
+      "category": "Joy",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Small kindness just brightened me.",
+      "persian": "یک لطف کوچک همین الان روشنم کرد.",
+      "transliteration": "yek LOTF-e kOochak hamin alan roshanam kard.",
+      "category": "Joy",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I hear laughter and it spreads.",
+      "persian": "می‌شنوم و خنده پخش می‌شود.",
+      "transliteration": "mishanavam va KHANDE pash mi-shavad.",
+      "category": "Joy",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I’m okay, and that’s joy.",
+      "persian": "الان حالِ من خوب است، همین شادی است.",
+      "transliteration": "alan hāl-e man khoob ast, hamin SHADI ast.",
+      "category": "Joy",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Even chores feel lighter right now.",
+      "persian": "حتی کارهای ریز هم الان سبک‌ترند.",
+      "transliteration": "hattī kārhā-ye riz ham alan sAKHTARand.",
+      "category": "Joy",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Sunlight found my shoulders today.",
+      "persian": "امروز نور به شونه‌هایم نشست.",
+      "transliteration": "emruz NUR be shāne-hāyam neshast.",
+      "category": "Joy",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I do the next tiny step.",
+      "persian": "من قدم بعدیِ کوچک را برمی‌دارم.",
+      "transliteration": "man qadam bAdy-e kUchak ra bar midAram.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I write it down, then move.",
+      "persian": "می‌نویسمش، بعد راه می‌افتم.",
+      "transliteration": "mi nevisamash, ba'd rāh mi ofTam.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Today, I practice saying no kindly.",
+      "persian": "امروز یاد می‌گیرم مهربانانه نه بگویم.",
+      "transliteration": "emruz yAd mi gereem mehribAnane nah beguyam.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I turn guilt into a plan.",
+      "persian": "گناه را تبدیل به برنامه می‌کنم.",
+      "transliteration": "gevAh ra tabdil be barname mi konam.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I stop hiding, I take action.",
+      "persian": "پنهان نمی‌شوم، اقدام می‌کنم.",
+      "transliteration": "penhAn nemishavam, EghdAm mi konam.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I clean one problem from my mind.",
+      "persian": "یک مسئله را از ذهنم جمع می‌کنم.",
+      "transliteration": "yek mas'aleh ra az zehn-am jam mi konam.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I set a boundary and keep it.",
+      "persian": "یک مرز می‌گذارم و پایش می‌ایستم.",
+      "transliteration": "yek marz mi gZAram va pây-e sh mi a.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Today, I follow the tug in me.",
+      "persian": "امروز دنبال کششِ درونم می‌روم.",
+      "transliteration": "emruz do keshesh-e darun-am miravam.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I write one honest line, then breathe.",
+      "persian": "یک جمله‌ی صادقانه می‌نویسم، بعد نفس می‌کشم.",
+      "transliteration": "yek jeomley-e sadiqaneh minevisam, bad nafas mikesham.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I capture sparks before they vanish.",
+      "persian": "جرقه‌ها را قبل از محو شدن می‌گیرم.",
+      "transliteration": "jervaqe-ha ra qabl az mov shodan migiram.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I ask, what am I secretly learning?",
+      "persian": "از خودم می‌پرسم، دارم پنهانی چی یاد می‌گیرم؟",
+      "transliteration": "az khodam mipseypam, am penhani chi yad migiram?",
+      "category": "Inspiration",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "A small win becomes my next idea.",
+      "persian": "یک موفقیت کوچک، ایده‌ی بعدی را می‌آورد.",
+      "transliteration": "yek movafegiat-e koochak, ide-ye baed ra miavard.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I turn silence into a creative cue.",
+      "persian": "سکوت را تبدیل می‌کنم به نشانه‌ی خلاقیت.",
+      "transliteration": "sokot ra tabdil mikonam be neshane-ye khalaghiyat.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I keep my hands busy, thoughts flow.",
+      "persian": "دست‌هایم را مشغول نگه می‌دارم، فکرها راه می‌افتند.",
+      "transliteration": "dast-ha-m ra mashghul nigeh midaram, fekrha rah miandazand.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "At Nowruz, we set out fresh herbs",
+      "persian": "در نوروز، سبزه و گیاهان تازه می‌گذاریم",
+      "transliteration": "dar norouz, SABZEH va gheYAHAN TEZAH mi-GHAAReem",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "We roast nuts and share them",
+      "persian": "مغزها و آجیل را تفت می‌دهیم، بعد تقسیم می‌کنیم",
+      "transliteration": "mogHZaha va AJIL ra taft mi-DEHIM, BAAD taqSIM mi-KONIM",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "We hang colored cloth for Eid",
+      "persian": "برای عید، پارچه‌های رنگی آویزان می‌کنیم",
+      "transliteration": "baraye eyd, PARCHEHAYE RANGI aavIZAN mi-KONIM",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "We write new year wishes on paper",
+      "persian": "آرزوهای سال نو را روی کاغذ می‌نویسیم",
+      "transliteration": "arZOHAYE sAL NO ra rooye kaGHAD mi-NeVISIM",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "We clean the house before celebrations",
+      "persian": "قبل از رسیدن حال‌وهوای عید، خانه را خوب می‌تکانیم",
+      "transliteration": "qabl az rasiDAN haal o HAVAye eyd, KHaNEH ra khoob mi-TAKAnim",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Family members call, even if busy",
+      "persian": "با اینکه سرمان شلوغ است، به هم زنگ می‌زنیم",
+      "transliteration": "ba inke SARMan SHOLOUGH ast, be ham ZANG mi-ZANIM",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "We keep a small bowl of water",
+      "persian": "کنار سفره یک کاسه آب هم می‌گذاریم",
+      "transliteration": "kENAR seFREH yek KASeh aab ham mi-GHAAReem",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I choose you, even when life shakes.",
+      "persian": "من تو را انتخاب می‌کنم، حتی وقتی دنیا می‌لرزد.",
+      "transliteration": "man TO ra entekhab mi-konam, haTTEI kHanzi daNya mi-LARZAD.",
+      "category": "Love",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Your voice calms my racing thoughts.",
+      "persian": "صدایت افکارم را آرام می‌کند.",
+      "transliteration": "seDA-yat afkAR-am ra A-ram mi-konad.",
+      "category": "Love",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Let me kiss your worries away.",
+      "persian": "بگذار نگرانی‌هایت را ببوسم و دور کنم.",
+      "transliteration": "be-gaar NE-GHA-ni-ha-yat ra be-bu-sam va DUR konam.",
+      "category": "Love",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I want your yes, not your silence.",
+      "persian": "می‌خواهم بله‌ات را، نه سکوتت را.",
+      "transliteration": "mi-xyAham BA-le-at ra, na seKU-tat ra.",
+      "category": "Love",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Hold me, and breathe with me.",
+      "persian": "دستت را بگیر، و با هم نفس بکشیم.",
+      "transliteration": "des-tat ra be-gir, va ba ham nafas be-ka-shim.",
+      "category": "Love",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "I trust your love to last.",
+      "persian": "من به ماندگاری عشق تو ایمان دارم.",
+      "transliteration": "man be maNDəgaari-ye ESHQ-e TO e-EMAN daaram.",
+      "category": "Love",
+      "generated_at": "2026-12-31T20:44:22.932817"
+    },
+    {
+      "english": "Stay, I like who you soften into.",
+      "persian": "بمان، دوست دارم ببینم با من چطور نرم می‌شوی.",
+      "transliteration": "ba-man, doost dA-ram be-bin-am bebinam ba man cho-TOUR narm mi-shi-vi.",
+      "category": "Love",
+      "generated_at": "2026-12-31T20:44:22.932817"
     }
   ],
-  "last_updated": "2026-12-30T20:03:39.175086"
+  "last_updated": "2026-12-31T20:44:22.932817"
 }
