@@ -1667,7 +1667,39 @@
     {
       "category": "Love",
       "date": "2026-12-31"
+    },
+    {
+      "category": "Positive Life",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Purpose",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Wisdom",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31T20:44:22.959201"
+  "last_updated": "2027-01-01T20:42:01.546511"
 }
